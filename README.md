@@ -37,6 +37,6 @@ Instead of reading about "how AI helps testers", I applied AI in practice to gen
 - Claude – long document summarization & structured planning
 - Gemini – visual/UI testing
 - Grok – live exploratory heuristics
-- Perplexity – fact-checking, compliance validation
+- Perplexity – fact-checking
 - DeepSeek – multilingual/boundary test data
 
